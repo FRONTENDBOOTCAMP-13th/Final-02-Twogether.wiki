@@ -16,6 +16,31 @@
 
 ### :technologist: 팀원 문서
 
-- [[역할 분담 및 담당자 | Team-Members]]
-- 회의록
-  - [[회의록 | Meeting-Notes]]
+- [[역할 분담 및 담당자 | Team-Members]]  
+
+<details>
+<summary><b>스크럼 회의</b></summary>  
+  - [[07월 07일 | scrum-0707]]  <br/>
+  - [[07월 08일 | scrum-0708]]  <br/>
+  - [[07월 09일 | scrum-0709]]  <br/>
+  - [[07월 10일 | scrum-0710]]  <br/>
+  - [[07월 11일 | scrum-0711]]  <br/>
+  - [[07월 14일 | scrum-0714]]  <br/>
+  - [[07월 15일 | scrum-0715]]  <br/>
+  - [[07월 16일 | scrum-0716]]  <br/>
+  - [[07월 17일 | scrum-0717]]  <br/>
+  - [[07월 21일 | scrum-0721]]  <br/>
+  - [[07월 22일 | scrum-0722]]  <br/>
+  - [[07월 23일 | scrum-0723]]  <br/>
+  - [[07월 24일 | scrum-0724]]  <br/>
+  - [[07월 25일 | scrum-0725]]  <br/>
+</details>
+
+<details>
+  <summary><b>스프린트 회의</b></summary>  
+  - [[Sprint 1 | Sprint1]]  <br/>
+  - [[Sprint 2 | Sprint2]]  <br/>
+  - [[Sprint 3 | Sprint3]]  <br/>
+  - [[Sprint 4 | Sprint4]]  <br/>
+  - [[Sprint 5 | Sprint5]]  <br/>
+</details>
