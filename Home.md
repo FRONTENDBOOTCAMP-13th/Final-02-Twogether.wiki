@@ -19,7 +19,7 @@ Twogether는 사용자 경험을 최우선으로 고려한 모던 잠옷 쇼핑�
       <td align="center"><a href="https://github.com/koo-rogie"><img src="https://avatars.githubusercontent.com/u/181197924?v=4" width="150" height="150" alt=""/><br /><sub><b> @koo-rogie </b></a></td>
       <td align="center"><a href="https://github.com/sawajirikim"><img src="https://avatars.githubusercontent.com/u/23518321?v=4" width="150" height="150" alt=""/><br /><sub><b> @jaehyun0620 </b></a></td>
       <td align="center"><a href="https://github.com/SiwonYoo"><img src="https://avatars.githubusercontent.com/u/90040577?v=4" width="150" height="150" alt=""/><br /><sub><b> @SiwonYoo </b></a></td>
-      <td align="center"><a href="https://github.com/apppiel"><img src="https://avatars.githubusercontent.com/u/94946906?v=4" width="150" height="150" alt=""/><br /><sub><b> @twkimfe </b></a></td>
+      <td align="center"><a href="https://github.com/apppiel"><img src="https://avatars.githubusercontent.com/u/94946906?v=4" width="150" height="150" alt=""/><br /><sub><b> @apppiel </b></a></td>
     </tr>
     <tr>
       <td align="center">구성연</td>
