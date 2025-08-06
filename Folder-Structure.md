@@ -37,8 +37,6 @@ src
 │   └── shop
 │       └── [productType]
 │           └── [id]
-│               └── [qnaId]
-│                   └── qna-post
 ├── assets
 ├── components
 │   ├── cart
