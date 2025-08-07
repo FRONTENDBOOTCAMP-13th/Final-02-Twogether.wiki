@@ -95,19 +95,19 @@
 <table>
   <tr>
     <td>
-      <img width="298" height="641" alt="image" src="https://github.com/user-attachments/assets/3d3db07a-e4fb-494a-a329-31640b09a43b" />
+      <img width="300" alt="image" src="https://github.com/user-attachments/assets/3d3db07a-e4fb-494a-a329-31640b09a43b" />
     </td>
     <td>
-      <img width="298" height="641" alt="image" src="https://github.com/user-attachments/assets/afd4f788-07f0-420c-9b10-2f0d096f4c0b" />
+      <img width="300" alt="image" src="https://github.com/user-attachments/assets/afd4f788-07f0-420c-9b10-2f0d096f4c0b" />
     </td>
     <td>
-      <img width="298" height="641" alt="image" src="https://github.com/user-attachments/assets/39330d5f-1cee-44fa-9c29-409cbd2cfa92" />
+      <img width="300" alt="image" src="https://github.com/user-attachments/assets/39330d5f-1cee-44fa-9c29-409cbd2cfa92" />
     </td>
   </tr>
 </table>
 
 # 2. 로그인
-## 2.1 로그인(/login)
+## 2-1. 로그인(/login)
 - `react-hook-form` 기반의 유효성 검사
 - 부가 기능: 비밀번호 보기 toggle, 이메일 저장 기능, 이메일 찾기 링크 제공
 - 인증되지 않은 이메일은 로그인 불가 → alert로 안내
@@ -124,7 +124,7 @@
   </tr>
 </table>
 
-## 2.2 이메일 찾기 (/find-email)
+## 2-2. 이메일 찾기 (/find-email)
 - 이름 + 휴대폰 번호를 통한 사용자 인증
 - 유효성 검사 통과 시 [확인] 버튼 활성화
 - 정보가 일치하지 않으면 에러 메시지 제공
@@ -140,18 +140,84 @@
   </tr>
 </table>
 
-# 마이페이지 - 리뷰
-## 리뷰 작성
+# 3. 마이페이지 - 리뷰
+## 3-1. 리뷰 작성(/my-page/order-list/[orderId]/[productId]/review-post)
+- 마이페이지 주문 내역에서 각 주문 상품별로 [리뷰 작성] 버튼 제공
+- 클릭 시 리뷰 작성 페이지로 이동
+- 입력 항목:
+  - 키 (선택): 초기화 버튼 제공
+  - 몸무게 (선택): 초기화 버튼 제공
+  - 사이즈 (선택): 초기화 버튼 제공
+  - 별점 (필수)
+  - 사진 등록 (선택): 최대 5장, 각 1MB 이하, 개별 삭제 가능
+  - 상품 후기 (필수): 2자 이상 200자 이하
+- 필수 항목 미입력 시 각 필드 아래 경고 메시지 표시
+- 제출 시
+  - ‘등록중입니다. 잠시만 기다려주세요’ 메시지와 반투명 검정 배경 표시
+  - 뒷배경 클릭 및 입력 제한, 스크롤만 가능
+- 업로드 완료 후 ‘내가 작성한 리뷰’ 페이지로 자동 이동
 
-## 리뷰 조회
+<table>
+  <tr>
+    <td>
+      <img width="298" height="644" alt="image" src="https://github.com/user-attachments/assets/a66227bf-c9d1-4a33-bc75-6ea3d09fdf6f" />
+    </td>
+    <td>
+      <img width="298" height="644" alt="image" src="https://github.com/user-attachments/assets/d219e4c1-5d24-49fb-b33b-285efbc5ae5c" />
+    </td>
+    <td>
+      <img width="298" height="644" alt="image" src="https://github.com/user-attachments/assets/a09d1342-20ec-41d6-bc7b-7cfe82aa3f22" />
+    </td>
+  </tr>
+</table>
 
-## 리뷰 수정
+## 3-2. 리뷰 조회(/my-page/review)
+- 마이페이지 ‘내가 작성한 리뷰’에서 확인 가능
+- 상품 상세 페이지 내 리뷰 탭에서도 확인 가능
+- 리뷰 목록은 최신순 정렬
+- 각 리뷰 카드 상단에 상품 정보 표시 (사진, 상품명, 가격)
+  - 상품명 클릭 시 해당 상품 상세 페이지로 이동
+- 리뷰 사진 클릭 시 모달로 확대 가능
+  - 여러 장일 경우 좌우 버튼으로 순차 조회 가능
+- 리뷰 카드 하단에 본인이 작성한 경우에만 ‘수정’, ‘삭제’ 버튼 노출
+- 상품 상세 페이지 리뷰 탭에서도 본인 리뷰일 경우 ‘수정’, ‘삭제’ 버튼 제공
 
-## 리뷰 삭제
+<table>
+  <tr>
+    <td>
+      <img width="298" height="644" alt="image" src="https://github.com/user-attachments/assets/9440c216-be27-42a7-adb2-95dffe140c70" />
+    </td>
+    <td>
+      <img width="298" height="644" alt="image" src="https://github.com/user-attachments/assets/d48313ad-ee38-42cc-8d19-f34021305272" />
+    </td>
+  </tr>
+</table>
 
+## 3-3. 리뷰 수정(/my-page/review/[reviewId]/edit-review)
+- 리뷰 목록 내 ‘수정’ 링크 클릭 시 리뷰 작성 페이지로 이동
+- 기존 리뷰 데이터가 폼에 채워진 상태로 노출
+- 텍스트, 라디오 버튼, 사진 모두 기존 내용 유지
+- 수정 완료 후 [수정] 버튼 클릭 시 저장 완료 처리
+<table>
+  <tr>
+    <td>
+      <img width="300" alt="image" src="https://github.com/user-attachments/assets/e90289b8-dc59-4dcd-ac3d-cce9dd33aa69" />
+    </td>
+    <td>
+      <img width="300" alt="image" src="https://github.com/user-attachments/assets/bbcaf815-f509-45a7-ae9e-50d252a2d966" />
+    </td>
+    <td>
+      <img width="300" alt="image" src="https://github.com/user-attachments/assets/c89a0ed3-d547-463c-b4a5-75a4c9d4e0c6" />
+    </td>
+  </tr>
+</table>
+
+## 3-4. 리뷰 삭제
+- 리뷰 목록 내 ‘삭제’ 버튼 클릭 시 ‘작성하신 리뷰를 삭제하시겠습니까?’ 확인 alert 표시
+- [확인] 클릭 시 삭제 처리 완료
 
 # 4. 마이페이지 - 개인 정보 수정
-## 4.1 개인 정보 수정 (/my-page/edit-profile)
+## 4-1. 개인 정보 수정 (/my-page/edit-profile)
 총 3단계로 구성된 개인 정보 수정 플로우를 구현하였습니다.
 1. **본인 인증(/edit-profile/verify)**
 - 이메일 입력 후, [이메일 전송] 버튼 클릭 시 인증 메일 발송 (6자리 숫자 코드)
@@ -193,7 +259,6 @@
 - '개인 정보 수정이 완료되었습니다.' 메시지 제공
 - 하단에 [MY PAGE], [HOME] 버튼 제공
 
-
 <table>
   <tr>
     <td>
@@ -208,7 +273,7 @@
   </tr>
 </table>
 
-## 프로필 사진 변경(/my-page)
+## 4-2. 프로필 사진 변경(/my-page)
 - 마이페이지 상단에 프로필 사진 + 사용자 이름 출력
 - 프로필 사진 클릭 시 모달 창 노출:
   - [기본 이미지] 버튼 → 프로필 이미지를 기본값으로 초기화
@@ -228,4 +293,3 @@
   </tr>
 </table>
 
-# 
