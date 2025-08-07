@@ -158,13 +158,13 @@
 <table>
   <tr>
     <td>
-      <img width="298" height="644" alt="image" src="https://github.com/user-attachments/assets/a66227bf-c9d1-4a33-bc75-6ea3d09fdf6f" />
+      <img width="300" alt="image" src="https://github.com/user-attachments/assets/a66227bf-c9d1-4a33-bc75-6ea3d09fdf6f" />
     </td>
     <td>
-      <img width="298" height="644" alt="image" src="https://github.com/user-attachments/assets/d219e4c1-5d24-49fb-b33b-285efbc5ae5c" />
+      <img width="300" alt="image" src="https://github.com/user-attachments/assets/d219e4c1-5d24-49fb-b33b-285efbc5ae5c" />
     </td>
     <td>
-      <img width="298" height="644" alt="image" src="https://github.com/user-attachments/assets/a09d1342-20ec-41d6-bc7b-7cfe82aa3f22" />
+      <img width="300" alt="image" src="https://github.com/user-attachments/assets/a09d1342-20ec-41d6-bc7b-7cfe82aa3f22" />
     </td>
   </tr>
 </table>
@@ -183,10 +183,10 @@
 <table>
   <tr>
     <td>
-      <img width="298" height="644" alt="image" src="https://github.com/user-attachments/assets/9440c216-be27-42a7-adb2-95dffe140c70" />
+      <img width="300" alt="image" src="https://github.com/user-attachments/assets/9440c216-be27-42a7-adb2-95dffe140c70" />
     </td>
     <td>
-      <img width="298" height="644" alt="image" src="https://github.com/user-attachments/assets/d48313ad-ee38-42cc-8d19-f34021305272" />
+      <img width="300" alt="image" src="https://github.com/user-attachments/assets/d48313ad-ee38-42cc-8d19-f34021305272" />
     </td>
   </tr>
 </table>
@@ -260,13 +260,13 @@
 <table>
   <tr>
     <td>
-      <img width="298" height="641" alt="image" src="https://github.com/user-attachments/assets/7cf0c765-8b96-424e-85e3-34a1fd926448" />
+      <img width="300" alt="image" src="https://github.com/user-attachments/assets/7cf0c765-8b96-424e-85e3-34a1fd926448" />
     </td>
     <td>
-      <img width="298" height="641" alt="image" src="https://github.com/user-attachments/assets/9448c7d2-9c48-4248-a0df-17676a2d0777" />
+      <img width="300" alt="image" src="https://github.com/user-attachments/assets/9448c7d2-9c48-4248-a0df-17676a2d0777" />
     </td>
     <td>
-      <img width="298" height="641" alt="image" src="https://github.com/user-attachments/assets/37caa690-3ede-4cd0-87a2-67854c3ded5d" />
+      <img width="300" alt="image" src="https://github.com/user-attachments/assets/37caa690-3ede-4cd0-87a2-67854c3ded5d" />
     </td>
   </tr>
 </table>
@@ -282,12 +282,43 @@
 <table>
   <tr>
     <td>
-      <img width="298" height="608" alt="image" src="https://github.com/user-attachments/assets/a546c823-3187-4593-a4e8-887b4ef51029" />
+      <img width="300" alt="image" src="https://github.com/user-attachments/assets/a546c823-3187-4593-a4e8-887b4ef51029" />
     </td>
     <td>
-      <img width="298" height="243" alt="image" src="https://github.com/user-attachments/assets/79cc1aad-1869-4e43-a421-272cbca732e7" /><br/>
-      <img width="298" height="243" alt="image" src="https://github.com/user-attachments/assets/c18785ca-cda2-4a51-a72d-38df4c16341d" />
+      <img width="300" alt="image" src="https://github.com/user-attachments/assets/79cc1aad-1869-4e43-a421-272cbca732e7" /><br/>
+      <img width="300" alt="image" src="https://github.com/user-attachments/assets/c18785ca-cda2-4a51-a72d-38df4c16341d" />
     </td>
   </tr>
 </table>
 
+# 5. 상품 검색
+- 검색 기준: 상품명, 상품 설명에 포함된 단어
+- 검색 바 아래에 최근 검색어 최대 5개까지 최신순으로 저장
+  - 기존 검색어 재검색 시 → 목록에서 앞으로 이동
+- 검색 결과:
+  - ‘검색어’ 검색 결과 00(개) 표시
+  - 로딩 중에는 → ‘검색 중입니다.’ 표시
+  - 결과 없을 경우 → ‘검색 결과가 없습니다.’ 표시
+  - 결과 있을 경우 → 검색된 상품 목록 출력
+
+<table>
+  <tr>
+    <td>
+      <img width="300" alt="image" src="https://github.com/user-attachments/assets/3163857a-fc84-4bba-8b8a-3071049efc23" />
+    </td>
+    <td>
+      <img width="300" alt="image" src="https://github.com/user-attachments/assets/15320e56-9c2b-44d0-bcaf-60d02ffe8db9" />
+    </td>
+  </tr>
+</table>
+
+# 기타
+
+## 공통 컴포넌트
+- 레이아웃 컴포넌트(/components/layout)
+  - Header, SubHeader, Footer, Navigation 
+- 공통 컴포넌트(/components/common)
+  - Button, LinkButton, Input, CheckBox, DropDown, Dialog, SubDialog
+
+# 담당자
+유시원 [@SiwonYoo](https://github.com/SiwonYoo)
