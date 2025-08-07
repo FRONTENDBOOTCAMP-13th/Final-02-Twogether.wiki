@@ -92,6 +92,20 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td>
+      <img width="298" height="641" alt="image" src="https://github.com/user-attachments/assets/3d3db07a-e4fb-494a-a329-31640b09a43b" />
+    </td>
+    <td>
+      <img width="298" height="641" alt="image" src="https://github.com/user-attachments/assets/afd4f788-07f0-420c-9b10-2f0d096f4c0b" />
+    </td>
+    <td>
+      <img width="298" height="641" alt="image" src="https://github.com/user-attachments/assets/39330d5f-1cee-44fa-9c29-409cbd2cfa92" />
+    </td>
+  </tr>
+</table>
+
 # 2. 로그인
 ## 2.1 로그인(/login)
 - `react-hook-form` 기반의 유효성 검사
@@ -164,13 +178,52 @@
   </tr>
 </table>
 
-
-
+2. **정보 수정(/edit-profile/form)**
+- 입력 항목: 이름, 휴대폰 번호
+- 기존 정보가 입력된 상태로 제공
+- 각 입력 우측에 리셋 버튼 → 클릭 시 수정 내용 제거, 기존 정보로 초기화
+- [비밀번호 변경하기] 체크박스 제공
+  - 체크 시 비밀번호 / 비밀번호 확인 인풋 노출
+  - 체크 해제 시 해당 인풋 제거
+- 유효성 검사:
+  - 회원가입과 동일한 조건 적용
+  - 휴대폰 번호는 실시간 중복 검사 수행 (유효성 통과 후에만 검사)
+- 모든 조건 충족 시 [완료] 버튼 활성화 → 다음 단계로 이동
+3. **수정 완료 (/edit-profile/success)**
+- '개인 정보 수정이 완료되었습니다.' 메시지 제공
+- 하단에 [MY PAGE], [HOME] 버튼 제공
 
 
 <table>
   <tr>
     <td>
+      <img width="298" height="641" alt="image" src="https://github.com/user-attachments/assets/7cf0c765-8b96-424e-85e3-34a1fd926448" />
+    </td>
+    <td>
+      <img width="298" height="641" alt="image" src="https://github.com/user-attachments/assets/9448c7d2-9c48-4248-a0df-17676a2d0777" />
+    </td>
+    <td>
+      <img width="298" height="641" alt="image" src="https://github.com/user-attachments/assets/37caa690-3ede-4cd0-87a2-67854c3ded5d" />
+    </td>
+  </tr>
+</table>
+
+## 프로필 사진 변경(/my-page)
+- 마이페이지 상단에 프로필 사진 + 사용자 이름 출력
+- 프로필 사진 클릭 시 모달 창 노출:
+  - [기본 이미지] 버튼 → 프로필 이미지를 기본값으로 초기화
+  - [사진 선택] 버튼 → 새 이미지 업로드
+- 업로드 중에는 사진 영역에 로딩 GIF 표시
+- 업로드 후 즉시 반영되어 적용됨
+
+<table>
+  <tr>
+    <td>
+      <img width="298" height="608" alt="image" src="https://github.com/user-attachments/assets/a546c823-3187-4593-a4e8-887b4ef51029" />
+    </td>
+    <td>
+      <img width="298" height="243" alt="image" src="https://github.com/user-attachments/assets/79cc1aad-1869-4e43-a421-272cbca732e7" /><br/>
+      <img width="298" height="243" alt="image" src="https://github.com/user-attachments/assets/c18785ca-cda2-4a51-a72d-38df4c16341d" />
     </td>
   </tr>
 </table>
