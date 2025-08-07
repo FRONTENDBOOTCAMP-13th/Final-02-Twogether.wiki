@@ -1,5 +1,4 @@
 _작성중입니다. 일어나서 더 정리할게요!_
-
 # 주요 기능 문서
 
 ## 1. 문서 개요
@@ -36,6 +35,7 @@ _작성중입니다. 일어나서 더 정리할게요!_
 - 설명: 전체 상품 목록을 무한스크롤 방식으로 불러옵니다.
 - 사용자 스토리:
 
+  - 사용자는 메인 화면에서 BEST, SALE 목록을 조회할 수 있다.
   - 사용자는 하단 메뉴바를 통해 원하는 카테고리로 진입할 수 있다.
   - 카테고리에 진입한 사용자는 해당 카테고리의 상품 목록을 무한 스크롤 방식으로 확인할 수 있다.
   - 상품 미리보기에서는 이미지 슬라이드를 통해 다양한 이미지를 확인할 수 있다.
@@ -59,12 +59,38 @@ _작성중입니다. 일어나서 더 정리할게요!_
   2. 응답으로 받은 상품 데이터를 화면에 렌더링
 
 - 예외/오류 처리:
-  - 네트워크 오류 → “상품을 불러올 수 없습니다.” 알림
-  - 데이터가 없을 경우 → “등록된 상품이 없습니다.” 표시
+<table>
+  <tbody>
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/8c4411c1-cb33-4c4c-bb32-b9e43611db03" width="300" height="650" alt="상품 전체 목록" /></td>
+    </tr>
+    <tr>
+      <td align="center">네트워크 오류, 데이터가 없을 경우</td>
+    </tr>
+  </tbody>
+</table>
+
 - 화면 시안:
-  <br />
-  <img width="300" height="650" alt="localhost_3000_shop(iPhone 14 Pro Max)" src="https://github.com/user-attachments/assets/8c4411c1-cb33-4c4c-bb32-b9e43611db03" />
-  <br />
+<table>
+  <tbody>
+    <tr>
+      <td><img  width="300" height="650" alt="메인 화면 BEST, SALE" src="https://github.com/user-attachments/assets/79b71716-55dd-49e8-8182-052490a772a2" /></td>
+      <td><img width="300" height="650" alt="image" src="https://github.com/user-attachments/assets/478813ec-aa53-4b2d-8312-ee95c9f3b14a" /></td>
+      <td>
+        <img width="300" height="650" alt="image" src="https://github.com/user-attachments/assets/b0f11a1f-b069-4bab-b8f2-af39e872d709" />
+      </td>
+      <td>
+        <img width="300" height="650"  alt="image" src="https://github.com/user-attachments/assets/358bfc19-a592-4bbe-9807-943874afcc6f" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center">메인 화면에서 BEST, SALE 항목 조회</td>
+      <td align="center">상품 전체 목록 조회</td>
+      <td align="center">카테고리 별 목록 조회(ACC)</td>
+      <td align="center">카테고리 별 목록 조회(ROBE)</td>
+    </tr>
+  </tbody>
+</table>
 
 - 우선순위: 필수
 
