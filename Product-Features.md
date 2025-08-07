@@ -167,7 +167,16 @@
   4. API 응답에 따라 아이콘 토글 및 카운트 업데이트
 
 - 예외/오류 처리:
-  - 요청 실패 → “찜 기능을 사용할 수 없습니다.” 알리고 로그인 페이지로 리디렉트
+<table>
+  <tbody>
+    <tr>
+      <td><img width="445" height="149" alt="image" src="https://github.com/user-attachments/assets/751771b3-8c0b-4a3c-bafd-25f0ea389096" /></td>
+    </tr>
+    <tr>
+      <td align="center">로그인 하지 않았을때</td>
+    </tr>
+  </tbody>
+</table>
 
 - 화면 시안:
 <table>
