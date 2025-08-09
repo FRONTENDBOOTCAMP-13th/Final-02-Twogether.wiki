@@ -67,7 +67,7 @@ Twogether는 사용자 경험을 최우선으로 고려한 모던 잠옷 쇼핑�
 | 일  | 월  | 화  | 수  | 목  | 금  | 토  |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 |    |    |    |    |    | 1  | 2  |
-| 3 | [4](https://github.com/FRONTENDBOOTCAMP-13th/Final-02-Twogether/wiki/scrum-0704) | [5](https://github.com/FRONTENDBOOTCAMP-13th/Final-02-Twogether/wiki/scrum-0705) | [6](https://github.com/FRONTENDBOOTCAMP-13th/Final-02-Twogether/wiki/scrum-0706) | [7](https://github.com/FRONTENDBOOTCAMP-13th/Final-02-Twogether/wiki/scrum-0707) | 8 | 9 |
+| 3 | [4](https://github.com/FRONTENDBOOTCAMP-13th/Final-02-Twogether/wiki/scrum-0804) | [5](https://github.com/FRONTENDBOOTCAMP-13th/Final-02-Twogether/wiki/scrum-0805) | [6](https://github.com/FRONTENDBOOTCAMP-13th/Final-02-Twogether/wiki/scrum-0806) | [7](https://github.com/FRONTENDBOOTCAMP-13th/Final-02-Twogether/wiki/scrum-0807) | 8 | 9 |
 | 10 | 11 | 12 | 13 | 14 | 15 | 16 |
 | 17 | 18 | 19 | 20 | 21 | 22 | 23 |
 | 24 | 25 | 26 | 27 | 28 | 29 | 30 |
